@@ -1,0 +1,2 @@
+{ "expo": { "name": "FoodGuard", "slug": "foodguard", "version": "1.0.0",
+  "plugins": [["expo-image-picker", { "cameraPermission": "Camera is used to scan food packs" }]] } }
